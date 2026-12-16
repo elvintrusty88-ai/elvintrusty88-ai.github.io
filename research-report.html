@@ -1,0 +1,82 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy and Security: A Research Report | Elvin Trusty, III</title><link rel="stylesheet" href="../assets/style.css"></head><body><header class="topbar"><div class="wrap"><a href="../index.html">Elvin Trusty, III</a><nav><a href="../index.html#work">Writing</a><a href="../index.html#about">About</a></nav></div></header><main class="wrap"><div class="doc-head"><div class="meta">CIS311 · Unit 7.1 · December 13, 2026</div><h1>Privacy and Security: A Research Report</h1><div class="meta">Elvin Trusty, III</div><a class="btn" href="../docs/research-report.pdf">Download PDF</a><a class="btn ghost" href="../index.html#work">All writing samples</a></div><article><h2 id="executive-summary">Executive Summary</h2>
+<p>An unprecedented quantity of data about individuals is collected and retained by a wide range of entities. Much of it is invaluable for identifying suspects and preventing acts against people and property, at home and abroad. At the same time, the collection, purchase, sale, and general use of this data can seriously harm the individuals concerned. To what extent do privacy and security conflict, and to what extent can both be preserved? This report reviews recent literature on that question, in the United States and elsewhere. Literature published over the past three years, drawn from several disciplines and retrieved from EBSCOhost databases, was reviewed, and ten articles met all criteria for inclusion. The findings were that (1) many recent U.S. statutes treat personal data as important to national security; (2) there are few, if any, legal restraints on government acquisition and use of personal data purchased from others; (3) creating weaknesses in encryption harms all users; (4) facial recognition and other automated processes used to screen people entering a country raise concerns about transparency and recourse; and (5) the actions and decisions of many other organizations significantly affect levels of privacy and security. Privacy and security can be strongly complementary. Achieving an appropriate balance requires minimizing the data collected, encrypting it, restricting access, and providing some form of external review.</p>
+<h2 id="introduction">Introduction</h2>
+<p>Until about 20 years ago, it was widely believed that giving those charged with protecting people and property more, and more detailed, information would increase security at the expense of privacy. After 9/11, that line of reasoning grew even stronger. The spread of smartphones and other devices has since made vast quantities of additional information about individuals available, and many organizations actively collect, aggregate, and use it. This data now routinely supports security goals, and criminals and adversaries have exploited it extensively.</p>
+<p>In this paper, “privacy” means the degree of control individuals have over the collection, access, and use of data about them. “Security” means freedom from harm or threat posed by a broad range of actors. Conflict follows naturally, because most methods of increasing security require collecting and accessing as much relevant data as possible.</p>
+<p>Many decisions are still made on the premise that more security necessarily costs some privacy, and vice versa. This paper reviews recent literature to identify where privacy and security conflict, where they are complementary, and how both can be maximized. It examines (1) views on the importance of personal data to national security, (2) government purchase of personal data, (3) “back doors” in encryption, (4) technologies used to screen people entering a country, and (5) data protection by other organizations. The focus is on U.S. issues, with references to practices in other countries, principally China and the European Union. Classified activities are beyond the scope of this paper, and no conclusions are offered as to what constitutes lawful activity.</p>
+<h2 id="methodology">Methodology</h2>
+<p>A literature review was the most appropriate method. Considerable analysis of applicable statutes and case law exists, as do many papers on the current practices and policies of governments and other organizations. Articles were located through EBSCOhost databases available via the Post University library: Academic Search Premier, Academic Search Ultimate, Business Source Complete, Legal Source, and Criminal Justice Abstracts with Full Text. Most searches combined two or more terms, for example “privacy” and “national security”; “encryption” and (“back door” or “lawful access”); and “data breach” and “privacy” and “cybersecurity.” All searches were limited to full-text, peer-reviewed publications since 2020. Results were screened to remove articles of questionable validity, articles not sufficiently current, and articles not applicable to the topic, including most books and reviews. The final ten comprised seven law review articles, two economic analyses, and one data science article.</p>
+<p>Each article was reviewed in full, and similar topics were noted and grouped. Five general topics were addressed by two or more articles, and these form the sections that follow. This method has clear limitations: it is confined to issues others have chosen to publish on, and many of the articles consist largely of opinions about how applicable law should be interpreted.</p>
+<h2 id="findings">Findings</h2>
+<p>Table 1 briefly describes each topic and lists the supporting references.</p>
+<p><strong>Table 1</strong><br><em>Topics and References</em></p>
+<div class="tablewrap"><table>
+
+<thead>
+<tr class="header">
+<th>Topic</th>
+<th>Comments</th>
+<th>Reference</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Importance of personal data to national security</td>
+<td>Several recent U.S. laws. Privacy legislation can coexist with extensive government surveillance.</td>
+<td>Swire and Sacks (2026); Jia (2024)</td>
+</tr>
+<tr class="even">
+<td>Government purchase of data</td>
+<td>A wide variety of data is readily available to government. Several ways to restrict this are proposed.</td>
+<td>Gilmore (2025); Solove (2026); Friedman (2026)</td>
+</tr>
+<tr class="odd">
+<td>Back doors in encryption</td>
+<td>Inappropriate from both technical and legal standpoints.</td>
+<td>Dizon and Meehan (2025); White (2024)</td>
+</tr>
+<tr class="even">
+<td>Facial recognition and other automated screening</td>
+<td>Individuals receive too little information about the basis for decisions and have limited recourse.</td>
+<td>Thommandru et al. (2025)</td>
+</tr>
+<tr class="odd">
+<td>Other organizations</td>
+<td>Tend to provide too little security and too little privacy. Public disclosure of data breaches matters.</td>
+<td>Lam and Seifert (2023); Chen et al. (2023)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="importance-of-personal-data-to-national-security">Importance of Personal Data to National Security</h3>
+<p>Several recent actions by the U.S. government show that it considers data about individuals important to national security. Swire and Sacks (2026) review statutes enacted since early 2024 that restrict the sale and transfer of data on U.S. persons to certain countries, China in particular. The authors argue that these are the first laws to treat personal data expressly as a “dual-use” item. A wide variety of data could be used by another country to locate and target individuals.</p>
+<p>Notably, China, long considered the model of a surveillance state, has passed and enforces several privacy statutes. Jia (2024) reviews these, including a comprehensive personal information protection law that took effect in 2021. He argues that they were enacted largely to limit the actions of businesses and other entities but were deliberately drafted to allow the government virtually unlimited access. Privacy legislation can therefore be entirely consistent with extensive government surveillance, depending on what it says about government access.</p>
+<h3 id="government-purchase-of-data">Government Purchase of Data</h3>
+<p>As generally understood, law enforcement must obtain a warrant based on probable cause before searching most property and records. As noted above, however, an extraordinary amount of information can be purchased from commercial sources. Gilmore (2025) concludes that nothing currently prevents law enforcement from buying this data. She views it as an important source for identifying and preventing terrorism and other activities by foreign powers, which also use these commercial sources extensively. She does not advocate prohibiting government purchases; instead, she would regulate sellers by statute and impose restrictions on government use.</p>
+<p>Solove (2026) is far more critical of current practices. He points out how much businesses and other entities now know about virtually every individual and notes that, under existing case law, government can obtain most of it with little or no restraint. He would impose substantial restrictions on collection and sale by these entities as a precondition for preserving any meaningful privacy.</p>
+<p>Friedman (2026) points out that law enforcement agencies collect and retain enormous quantities of data on individuals who are not suspected of any illegal activity. He proposes that an independent “data trust” collect and retain this data, with access governed by statute and by rules set by the trustees.</p>
+<p>Although these authors differ on the size of the problem, all recognize that appropriate controls are currently lacking, and each proposes ways to impose them.</p>
+<h3 id="back-doors-in-encryption">Back Doors in Encryption</h3>
+<p>Dizon and Meehan (2025) explain several basic concepts on which encryption relies. Legislation that ignores these concepts may produce inadequate or counterproductive outcomes. Every proposal for “lawful access” to encrypted data assumes that access can be limited to authorized parties.</p>
+<p>White (2024) discusses allegations that the NSA induced vendors to sell products with known weaknesses. He considers three arguments that this could be constitutional and rejects all of them, concluding primarily that it would be “unreasonable” under the Fourth Amendment because users would not know about the weakness. Technically, any such weakness is available to any party able to discover it, so building in “lawful access” lowers security for all users, including the government.</p>
+<h3 id="automated-screening-of-individuals">Automated Screening of Individuals</h3>
+<p>Facial recognition and other automated processes offer clear advantages in deciding whether a person should be admitted to a country. However, Thommandru et al. (2025) identify deficiencies in the EU process that uses facial recognition and other algorithms to assess the risk posed by visa-free travelers. In particular, individuals receive little or no information about why an unfavorable decision was made and have limited means of appeal. Given the broad exceptions for national security, the authors conclude that there may be no effective way to ensure a proper decision or obtain redress. Verifying identity and assessing the potential for unlawful acts is clearly desirable, but to be effective, the process must include a reliable way to detect erroneous decisions. Appropriate records and human review appear essential.</p>
+<h3 id="actions-of-other-organizations">Actions of Other Organizations</h3>
+<p>Most data about individuals is collected, used, and retained by entities other than government. Lam and Seifert (2023) analyze how businesses decide on levels of privacy and security. They conclude that the two are interrelated, that businesses generally provide less of each than is desirable, and that several interacting types of legislation would be needed to reach appropriate levels.</p>
+<p>Chen et al. (2023) analyzed disclosures in 558 company annual reports, half of which followed a data breach. They found a significant increase in cybersecurity risk disclosures after a significant breach, and share prices declined when those disclosures later decreased. Full disclosure of these risks, and of breaches, therefore appears valuable to investors. Together, these two papers show that a wide range of business decisions has major effects on levels of privacy and security.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>This review shows many instances in which privacy and security are strongly complementary. Personal data is considered important to national security. Intentionally weakening encryption decreases security. Decisions by a wide range of other organizations determine the levels of both. Where conflict does appear, it relates mostly to the very broad access to data that government now has, and in each case the suggested remedy involves restricting that access.</p>
+<p>Appropriate levels of both privacy and security can therefore be provided by collecting and retaining only the data a function requires, encrypting it, limiting access to those who need it to perform their duties, and reviewing how it is used. The last two are standard practice for anyone with access to classified information. Applying all four should give those who protect people and property the information they need while addressing the public’s legitimate concerns. These are all issues that CIS professionals will be called upon to address.</p>
+<h2 id="references">References</h2>
+<div class="refs">
+<p>Chen, J., Henry, E., &amp; Jiang, X. (2023). Is cybersecurity risk factor disclosure informative? Evidence from disclosures following a data breach. <em>Journal of Business Ethics, 187</em>(1), 199–224. https://doi.org/10.1007/s10551-022-05107-z</p>
+<p>Dizon, M. A. C., &amp; Meehan, A. (2025). Technical principles and protocols of encryption and their significance and effects on technology regulation. <em>Information &amp; Communications Technology Law, 34</em>(2), 79–105.</p>
+<p>Friedman, B. (2026). Policing agency data trusts. <em>Northwestern University Law Review, 120</em>(4), 818–878.</p>
+<p>Gilmore, S. (2025). Law enforcement’s use of commercially acquired information: How can Congress strike a legislative balance between privacy concerns and national security risks in the absence of Fourth Amendment protections? <em>Journal of National Security Law &amp; Policy, 15</em>(3), 421–437.</p>
+<p>Jia, M. (2024). Authoritarian privacy. <em>University of Chicago Law Review, 91</em>(3), 733–809.</p>
+<p>Lam, W. M. W., &amp; Seifert, J. (2023). Regulating data privacy and cybersecurity. <em>Journal of Industrial Economics, 71</em>(1), 143–175. https://doi.org/10.1111/joie.12316</p>
+<p>Solove, D. J. (2026). Privacy in authoritarian times: Surveillance capitalism and government surveillance. <em>Boston College Law Review, 67</em>(1), 51–125.</p>
+<p>Swire, P., &amp; Sacks, S. (2026). Personal data as a dual-use technology: Critically assessing the new alliance of privacy and national security. <em>Virginia Journal of International Law, 66</em>(3), 419–485.</p>
+<p>Thommandru, A., Mone, V., Shokhijakhon, F., &amp; Mirzayev, G. (2025). Algorithmic profiling and facial recognition in EU border control: Examining ETIAS decision-making, privacy and law. <em>WIREs Data Mining and Knowledge Discovery, 15</em>(2), Article e70013. https://doi.org/10.1002/widm.70013</p>
+<p>White, R. M. (2024). Encryption backdoors and the Fourth Amendment. <em>Marquette Law Review, 108</em>(2), 465–529.</p>
+</div>
+</article></main><footer><div class="wrap">Writing samples from CIS311: Technical Writing in CIS, Post University, 2026. Professor Monique Ferraro.</div></footer></body></html>
